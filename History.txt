@@ -1,0 +1,586 @@
+    1  gh pr create -B main -H Q12345
+    2  git fetch origin
+    3  git branch -a
+    4  git log --oneline --graph --all -15
+    5  git status
+    6  git switch -c Q12345-fixed origin/main
+    7  git switch Q12345
+    8  git merge origin/main --allow-unrelated-histories
+    9  git push origin Q12345
+   10  gh pr create -B main -H Q12345
+   11  gh pr merge 2 --merge
+   12  git status
+   13  git checkout main
+   14  git status
+   15  nano q7.sh
+   16  nano q8.txt
+   17  git add q7.sh
+   18  git commit -m "push q7.sh"
+   19  git push -u origin main
+   20  git pull --rebase origin main
+   21  git push -u origin main
+   22  git add q8.txt
+   23  git commit -m "push q8.txt onto main"
+   24  git push -u origin main
+   25  ls
+   26  cd devovps 
+   27  cd devops 
+   28  ls
+   29  cd ca1-test
+   30  ls
+   31  cd ..
+   32  clear
+   33  mkdir practice 
+   34  cd practice
+   35  git clone git@github.com:cathal-labs/test.git
+   36  git config --global user.name "cathal-labs"
+   37  git config --global user.email "cathal.meenan03@gmail.com"
+   38  git status
+   39  git auth login
+   40  git --help
+   41  gh auth login
+   42  gh repo create practice --private
+   43  gh repo delete practice
+   44  cd
+   45  ls
+   46  cd devops
+   47  ls
+   48  rmdir practice
+   49  cd practice
+   50  ls
+   51  cd test
+   52  ls
+   53  rm test.sh
+   54  cd ..
+   55  rmdir test
+   56  cd test
+   57  ls
+   58  cd ..
+   59  gh config set -h github.com git_protocol ssh
+   60  gh repo create study --private
+   61  git clone git@github.com:cathal-labs/study.git
+   62  nano test.sh
+   63  bash test.sh
+   64  git add test.sh
+   65  ls
+   66  cd study
+   67  cd ..
+   68  rm test.sh
+   69  cd study
+   70  nano test.sh
+   71  bash test.sh
+   72  git add test.sh
+   73  git commit -m "git practice"
+   74  git push -u origin
+   75  git status
+   76  gh api -X PUT repos/cathal-labs/study/Collaborators/CathalM462
+   77  gh repo add-collaborator CathalM462
+   78  gh api -X PUT repos/cathal-labs/study/collaborators/CathalM462
+   79  gh issue create
+   80  gh issue edit 1 --add.label "enhancement"
+   81  gh issue edit 1 --add-label "enhancement"
+   82  gh issue edit 1 --add-assignee CathalM462
+   83  git checkout -b labelfix
+   84  git checkout labelfix
+   85  nano test2.sh
+   86  git add test2.sh
+   87  git commit -m test2.sh
+   88  git push -u labelfix
+   89  git checkout main
+   90  git pull origin main
+   91  git checkout labelfix
+   92  git push -u origin labelfix
+   93  gh pr create
+   94  gh pr merge --merge
+   95  gh pr view 1
+   96  git branch
+   97  git status
+   98  git switch main
+   99  git checkout -b branch2
+  100  git switch branch2
+  101  nano branchtest.sh
+  102  git add .
+  103  git commit -m "bracnh test"
+  104  git push -u origin branch2
+  105  git switch main
+  106  git pull origin main
+  107  git merge branch2
+  108  git push origin main
+  109  git status
+  110  git checkout -b branch1
+  111  git switch branch1
+  112  nano branchtest.sh
+  113  git branch
+  114  nano branchtest.sh
+  115  git add .
+  116  git commit -m "bracnh test"
+  117  git push -u origin branch1
+  118  git pull origin main
+  119  git switch main
+  120  git push origin main
+  121  git pull origin main
+  122  git merge branch1
+  123  git push origin main
+  124  ls
+  125  cd devops
+  126  ls
+  127  cd practice
+  128  mkdir github-test
+  129  cd github-test
+  130  git init
+  131  git branch
+  132  git status
+  133  git config --global init.defaultBranch main
+  134  git statu
+  135  git statua
+  136  git status
+  137  git config --global init.defaultBranch main
+  138  git status
+  139  clear
+  140  git push -u origin github-test
+  141  git push -u origin
+  142  git push --set-upstream origin main
+  143  git branch -m main
+  144  git status
+  145  git push --set-upstream origin main
+  146  clear
+  147  nano hello.sh
+  148  git add .
+  149  git commit -m "practice"
+  150  git push -u origin main
+  151  gh repo create github-test --private --source=. --remote=origin
+  152  git push -u origin main
+  153  git status
+  154  git
+  155  git log
+  156  gh auth login
+  157  gh create github-test --public --clone
+  158  gh repo create github-test --public --clone
+  159  gh repo create github-test --public 
+  160  gh repo create github-test --public --clone
+  161  git remote add origin git@github.com:cathal-labs/github-test.git
+  162  git remote -v
+  163  git push -u origin main
+  164  gh repo view cathal-labs/github-test
+  165  git remote add origin URL
+  166  git push -u origin main
+  167  git remote -v
+  168  git checkout -b branch1
+  169  nano feature.txt
+  170  git add feature.txt
+  171  git commit -m "branch push"
+  172  git push -u origin branch1
+  173  git switch main
+  174  git pull origin main
+  175  git merge branch1
+  176  git push origin main
+  177  gh issue create
+  178  gh label create enhancement
+  179  git checkout -b update-feature
+  180  nano hello.sh
+  181  git add .
+  182  git commit -m "updated hello.sh"
+  183  git push -u origin update-feature
+  184  git switch main
+  185  git pull origin main
+  186  gh pr create --base main --head update-hello
+  187  gh pr view 1
+  188  gh pr merge 1 --merge
+  189  ls
+  190  cd devops
+  191  git clone git@github.com:pearse1104/CA1-CLOUD.git
+  192  ls
+  193  cd CA1-CLOUD
+  194  ls
+  195  bash user.sh
+  196  ls
+  197  gh repo create devopsCA1cloud --public
+  198  gh repo create devopsCA1cloud --public --source. --remote=origin
+  199  gh repo create devopsCA1cloud --public --source. --remote=origin.
+  200  gh repo create devopsCA1cloud --public --sourc. --remote=origin.
+  201  gh repo create devopsCA1cloud --public --source --remote=origin.
+  202  gh repo create devopsCA1cloud --public --source --remote=origin
+  203  ls
+  204  clear
+  205  git clone git@github.com:cathal-labs/devopsCA1cloud.git
+  206  ls
+  207  git add .
+  208  git init
+  209  cd devopsCA1cloud
+  210  git init
+  211  git add .
+  212  git commit -m "commiting 2 files"
+  213  cd ..
+  214  ls
+  215  git add .
+  216  cd devopsCA1cloud
+  217  git push origin main
+  218  git status
+  219  clear
+  220  gh auth login
+  221  gh repo create devopsCA1cloud --public --source=. --remote=origin.
+  222  ls
+  223  cd ..
+  224  ls
+  225  git add myID.txt
+  226  git add user.sh
+  227  git commit -m "commiting user.sh and myID.txt"
+  228  git push origin main
+  229  cd devopsCA1cloud
+  230  mv ../CA1-CLOUD/myID.txt
+  231  cp ../CA1-CLOUD/myID.txt
+  232  cp --help
+  233  mv ../CA1-CLOUD/myID.txt devopsCA1cloud
+  234  cd ..
+  235  mv ../CA1-CLOUD/myID.txt devopsCA1cloud
+  236  ls
+  237  cd devopsCA1cloud
+  238  ls
+  239  cd ..
+  240  mv ../CA1-CLOUD/user.sh devopsCA1cloud
+  241  cd devopsCA1cloud
+  242  ls
+  243  git add myID.txt
+  244  git add user.sh
+  245  git commit -m "commiting user.sh and myID.txt"
+  246  git push origin main
+  247  gh issue create
+  248  gh edit issue 1
+  249  gh edit issue issue1
+  250  git clone git@github.com:pearse1104/X00223404.git
+  251  ls
+  252  cd X00223404
+  253  ls
+  254  cd ..
+  255  mv ../devopsCA1cloud/user.sh X00223404
+  256  cd X00223404
+  257  ls
+  258  bash user.sh
+  259  ls
+  260  git add myID.txt
+  261  git add user.sh
+  262  git commit -m "Commiting the files to the collab repo"
+  263  git push -u origin main
+  264  git checkout -b myCloudBranch
+  265  nano myID.txt
+  266  git add myID.txt
+  267  git commit -m "Second Version"
+  268  git push -u origin myCloudBranch
+  269  git checkout main
+  270  git pull origin main
+  271  git merge myCloudBranch
+  272  git push origin main
+  273  history > history.txt
+  274  ls
+  275  git add history.txt
+  276  git commit -m "All commands used during ca"
+  277  git push -u origin main
+  278  ls
+  279  cd devops
+  280  ls
+  281  mkdir week9
+  282  cd week9
+  283  git clone git@github.com:cathal-labs/lab9.git
+  284  ls
+  285  cd lab9
+  286  nano validate-data.sh
+  287  cat validate-data.sh
+  288  chmod +x validate-data.sh
+  289  ./validate-data.sh Cathal 123456789
+  290  nano validate-data.sh
+  291  ./validate-data.sh Cathal 123456789
+  292  nano validate-data.sh
+  293  ./validate-data.sh Cathal 123456789
+  294  ./validate-data.sh Cathallllllllll 123456789
+  295  ./validate-data.sh Cathallllllllllllllllll 123456789333
+  296  bash validate-data.sh Cathal 123456789
+  297  cd ..
+  298  gh issue list --repo cathal-labs/lab9
+  299  cat validate-data.sh
+  300  cd lab9
+  301  cat validate-data.sh
+  302  bash validate-data.sh Cathal 123456789
+  303  bash validate-data.sh Cathallllllllllllllllll 123456789333
+  304  mkdir -p .github/workflows
+  305  ls
+  306  nano .github/workflows/basictests.yml
+  307  cat .github/workflows/basictests.yml
+  308  ls -R .github
+  309  git add validate-data.sh .github/workflows/basictests.yml
+  310  git commit -m "adding the basic validation test"
+  311  git push -u origin main
+  312  gh run list
+  313  cat .github/workflows/basictests.yml
+  314  nano .github/workflows/basictests.yml
+  315  git add .github/workflows/basictests.yml
+  316  git commit -m "Fix basic tests workflow"
+  317  it push origin main
+  318  git push origin main
+  319  git pull
+  320  git push -u origin main
+  321  git pull origin main
+  322  git pull --no-rebase origin main
+  323  git push -u origin main
+  324  nano .github/workflows/basictests.yml
+  325  git add .github/workflows/basictests.yml
+  326  git commit -m "Fix basic tests workflow"
+  327  git push -u origin main
+  328  gh run list
+  329  gh run view 43424145959 --log-failed
+  330  ./validate-data.sh Cathal 123456789 | grep -x "PASS"
+  331  cat validate-data.sh
+  332  nano validate-data.sh
+  333  chmod +x validate-data.sh
+  334  git add validate-data.sh
+  335  git commit -m "Fix uppercase validation output"
+  336  git push origin main
+  337  gh run list
+  338  ls
+  339  cd devops
+  340  ls
+  341  mkdir week10
+  342  cd week10
+  343  ls
+  344  tar xvf doc.tar
+  345  ls
+  346  cd docker-bash
+  347  ls
+  348  nano dockerfile
+  349  cat dockerfile
+  350  docker build -t bash .
+  351  docker run -t bash
+  352  cd ..
+  353  ls
+  354  cd docker-your-bash
+  355  ls
+  356  nano ur-bash
+  357  cat ur-bash
+  358  docker build -t bash .
+  359  docker run -t bash
+  360  ls
+  361  nano urhellow.sh
+  362  cat ur-bash
+  363  docker build -t urhello .
+  364  docker run --name ur-bash-container ur-bash
+  365  clear
+  366  cat ur-bash
+  367  docker build -t ur-bash .
+  368  docker run --name ur-bash-container ur-bash
+  369  clear
+  370  cat ur-bash
+  371  docker build -t ur-bash -f ur-bash .
+  372  ls -l
+  373  nano
+  374  ls
+  375  nano ur-bash
+  376  clear
+  377  cat ur-bash
+  378  docker build -t ur-bash -f ur-bash .
+  379  docker run -t bash
+  380  docker run -t ur-bash
+  381  docker images
+  382  cd ..
+  383  ls
+  384  cd docker-py2test
+  385  ls
+  386  cat dockerfile
+  387  docker build -t py2test -f dockerfile .
+  388  docker run --name py2test py2test
+  389  docker run -t py2test
+  390  ls
+  391  cat dockerfile
+  392  cd ..
+  393  ls
+  394  cd docker-py3test
+  395  ls
+  396  nano dockerfile
+  397  ls
+  398  cd ..
+  399  cd docker-py3test
+  400  nano dockerfile
+  401  cat dockerfile
+  402  docker build -t py3test -f dockerfile .
+  403  docker run -t py3test
+  404  docker ps -a
+  405  docker images
+  406  cd ..
+  407  ls
+  408  mkdir ubuntu-bash
+  409  cd ubuntu-bash
+  410  ls
+  411  cd devops
+  412  ls
+  413  cd week10
+  414  cd ubuntu-bash
+  415  cd devops
+  416  cd week10
+  417  cd ubuntu-bash
+  418  ls
+  419  cd devops
+  420  ls
+  421  mkdir week11
+  422  cd week11
+  423  ls
+  424  nano index.html
+  425  git clone git@github.com:cathal-labs/lab11.git
+  426  nano index.html
+  427  cat index.html
+  428  git add index.html
+  429  ls
+  430  cd lab11
+  431  cd ..
+  432  mv index.html lab11
+  433  cd lab11
+  434  clear
+  435  ls
+  436  clear
+  437  nano index.html
+  438  cat index.html
+  439  git add index.html
+  440  git commit -m "index html file"
+  441  git push -u origin main
+  442  mkdir -p .github/workflows
+  443  nano .github/workflows/cicd.yml
+  444  cat .github/workflows/cicd.yml
+  445  git add .github/workflows/cicd.yml
+  446  git commit -m "cicd v1"
+  447  git push -u origin main
+  448  nano .github/workflows/cicd.yml
+  449  clear
+  450  nano index.html
+  451  cat index.html
+  452  git add .
+  453  git commit -m "cicd v2"
+  454  git push -u origin main
+  455  nano index.html
+  456  cat index.html
+  457  git add index.html
+  458  git commit -m "cicd-v3"
+  459  git push -u origin main
+  460  html-validate index.html
+  461  cat .github/workflows/cicd.yml
+  462  nano .github/workflows/cicd.yml
+  463  git add .
+  464  git commit -m "cicd-v3"
+  465  git push -u origin main
+  466  nano index.html
+  467  git add .
+  468  git commit -m "cicd-v3"
+  469  git push -u origin main
+  470  nano .github/workflows/cicd.yml
+  471  nano .github/workflows/bash-ci.yml
+  472  git add .github/workflows/
+  473  git commit -m "Add separate HTML and Bash workflows"
+  474  git push origin main
+  475  nano hello.sh
+  476  cat hello.sh
+  477  git add hello.sh
+  478  git commit -m "bash-file v1"
+  479  git push -u origin main
+  480  nano hello.sh
+  481  cat hello.sh
+  482  git add hello.sh
+  483  git commit -m "fixed bash-file"
+  484  git push -u origin main
+  485  nano hello.sh
+  486  git add hello.sh
+  487  git push -u origin main
+  488  git commit -m "fixed bash-file"
+  489  git push -u origin main
+  490  nano index.html
+  491  git add index.html
+  492  git commit -m "changed index file"
+  493  git push -u origin main
+  494  cat index.html
+  495  nano hello.sh
+  496  git add hello.sh 
+  497  git add index.html
+  498  git commit -m "edit both test"
+  499  git push -u origin main
+  500  ls
+  501  cd deveops
+  502  cd devops
+  503  clear
+  504  ssh -T git@github.com
+  505  clear
+  506  mkdir CA2
+  507  cd CA2
+  508  git clone git@github.com:pearse1104/devopsCA2q1.git
+  509  cd devopsCA2q1
+  510  ls
+  511  git clone git@github.com:cathal-labs/DevOpsCA2q1.git
+  512  ls
+  513  nano cicd.yml
+  514  nano index.html
+  515  mv index.html DevOpsCA2q1
+  516  ls
+  517  mv cicd.yml DevOpsCA2q1
+  518  ls
+  519  cd DevOpsCA2q1
+  520  ls
+  521  mkdir -p .github/workflows
+  522  mv cicd.yml .github/workflows
+  523  ls -a
+  524  cd .github
+  525  ls
+  526  cd workflows
+  527  ls
+  528  cd ..
+  529  git add .
+  530  git commit -m "v1"
+  531  git push -u origin main
+  532  whoami > Me.txt
+  533  historty > History.txt
+  534  git add Me.txt
+  535  git add History.txt
+  536  git commit -m "Me.txt and History.txt"
+  537  git push
+  538  cat History.txt
+  539  history
+  540  history > History.txt
+  541  cat History.txt
+  542  git add History.txt
+  543  git commit -m "History.txt fixed"
+  544  git push
+  545  clear
+  546  cd ..
+  547  ls
+  548  git clone git@github.com:pearse1104/devopsCA2q2.git
+  549  cd devopsCA2q2
+  550  ls
+  551  nano bash-ci.yml
+  552  git clone git@github.com:cathal-labs/DevOpsCA2q2.git
+  553  ls
+  554  mv bash-ci.yml DevOpsCA2q2
+  555  mv hello.sh DevOpsCA2q2
+  556  mv index.html DevOpsCA2q2
+  557  nano bash-ci.yml
+  558  cd DevopsCA2q2
+  559  cd DevOpsCA2q2
+  560  ls
+  561  nano bash-ci.yml
+  562  mkdir .github/workflows
+  563  mkdir -p .github/workflows
+  564  mv bash-ci.yml .github/workflows
+  565  ls -a
+  566  cd .github
+  567  cd workflows
+  568  ls
+  569  cd ..
+  570  nano hello.sh
+  571  nano .github/workflows/ bash-ci.yml
+  572  nano .github/workflows/bash-ci.yml
+  573  git add .
+  574  git commit -m "v1"
+  575  git push -u origin main
+  576  git checkout -b BASH-CI
+  577  nano .github/workflows/bash-ci.yml
+  578  git add .
+  579  git commit -m "v2"
+  580  git push -u origin BASH-CI
+  581  git switch main
+  582  git branch
+  583  git merge BASH-CI
+  584  git push
+  585  whoami > Me.txt
+  586  history > History.txt
